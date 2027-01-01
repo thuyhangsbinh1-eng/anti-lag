@@ -1,5 +1,5 @@
 
-local ID_ANH = 0 -- thay bằng ID ảnh của bạn
+local ID_ANH = 14103269909
 
 local Players = game:GetService("Players")
 local Lighting = game:GetService("Lighting")
