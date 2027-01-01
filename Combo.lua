@@ -102,7 +102,6 @@ avatar.InputBegan:Connect(function(input)
 		moved = false
 	end
 end)
-
 UIS.InputChanged:Connect(function(input)
 	if not drag then return end
 	if input == drag or input.UserInputType == Enum.UserInputType.MouseMovement then
@@ -111,10 +110,10 @@ UIS.InputChanged:Connect(function(input)
 		if moved then
 			avatar.Position = UDim2.fromOffset(startPos.X.Offset + d.X, startPos.Y.Offset + d.Y)
 			lag.Position = avatar.Position + UDim2.fromOffset(65, 0)
+			lock.Position = avatar.Position + UDim2.fromOffset(0, 65)
 		end
 	end
 end)
-
 UIS.InputEnded:Connect(function(input)
 	if drag and input.UserInputType == drag.UserInputType then
 		drag = nil
